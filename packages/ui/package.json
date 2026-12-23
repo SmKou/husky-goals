@@ -1,0 +1,25 @@
+{
+	"name": "@husky-goals/ui",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"exports": {
+		".": "./src/index.ts"
+	},
+	"scripts": {
+		"lint": "eslint .",
+		"typecheck": "tsc --noEmit"
+	},
+	"peerDependencies": {
+		"react": "*",
+		"react-native": "*"
+	},
+	"devDependencies": {
+		"@husky-goals/config": "workspace:*",
+		"@types/react": "~19.3.0",
+		"eslint": "^9.39.5",
+		"react": "19.3.0",
+		"react-native": "0.88.1",
+		"typescript": "~6.0.3"
+	}
+}

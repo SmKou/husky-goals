@@ -1,0 +1,12 @@
+{
+	"name": "@husky-goals/tools",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"icons": "node generate-icons.js"
+	},
+	"devDependencies": {
+		"sharp": "^0.34.5"
+	}
+}

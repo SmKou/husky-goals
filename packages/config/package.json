@@ -1,0 +1,26 @@
+{
+	"name": "@husky-goals/config",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"exports": {
+		"./tsconfig.base.json": "./tsconfig.base.json",
+		"./tsconfig.react-native.json": "./tsconfig.react-native.json",
+		"./eslint": "./eslint.js",
+		"./eslint-expo": "./eslint-expo.js",
+		"./prettier": "./prettier.js",
+		"./env": "./env.ts"
+	},
+	"dependencies": {
+		"@eslint/js": "^9.39.5",
+		"eslint-plugin-react-hooks": "^7.1.1",
+		"globals": "^17.15.0",
+		"typescript-eslint": "^8.74.0",
+		"zod": "^4.6.7",
+		"eslint-config-expo": "^58.0.4"
+	},
+	"peerDependencies": {
+		"eslint": "^9.39.0",
+		"typescript": "~6.0.3"
+	}
+}

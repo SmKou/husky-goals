@@ -1,0 +1,4 @@
+{
+	"extends": "@husky-goals/config/tsconfig.react-native.json",
+	"include": ["src"]
+}

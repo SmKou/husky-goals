@@ -1,0 +1,9 @@
+packages:
+  - packages/*
+  - apps/*
+  - server
+  - tools
+
+# Dependency install scripts pnpm may run (true) or skip (false).
+allowBuilds:
+  sharp: false # uses prebuilt binaries; its script only builds from source
